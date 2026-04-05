@@ -1,0 +1,14 @@
+# ─── AI Smart Attendance System — Dependencies ───────────────────────────────
+#
+# Face stack: OpenCV Haar Cascade + OpenCV LBPH
+# Install with one command:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+streamlit>=1.32.0
+opencv-contrib-python>=4.9.0   # includes cv2.face (LBPH recognizer) + default cascades
+ultralytics>=8.1.0             # YOLOv8 (auto-downloads model weights)
+numpy>=1.24.0
+pandas>=2.0.0
+plotly>=5.18.0
+Pillow>=10.0.0
